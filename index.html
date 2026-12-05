@@ -2,7 +2,8 @@
 <html>
 
     <head>
-        <title>Home</title>
+        <title>Yumi - Homepage</title>
+        <link rel="icon" type="image/png" href="elements/site_icon.png">
     
         <style>
             body {
@@ -13,75 +14,71 @@
             }
             h1{color: crimson}
             p{color: purple}
-            
-            
-            table {
-                border: 1px solid crimson;
+
+            button {
+                background-color: purple;
                 color: white;
+
+                border: 2px solid white;
+                border-color: gold;
+                border-radius: 20px;
+
+                height: 40px;
+                width: 100px;
+                margin: 1px;
             }
-            tr {
-                color:orange;
-                
-            }
-            td {
-                border: 1px solid crimson;
-                color:yellow;
-                
-            }
-            a {
-                color:pink;
-            }
+
+
+
         </style>
+
     </head>
 
     <body>
 
         <header>
-			<hr><!-- horizontal rule -->
+	    <hr>		
             <p>Header</p>
-			<hr>
+	    <hr>
         </header>
+
+
+
+
+
 
         <main>
             <h1>Title</h1>
-            <table>
-                <!--
-                tr = table row
-                th = table header
-                td = table data
-                -->
-                <tr>
-                    <th>
-                        Youtube
-                    </th>
-                    <th>
-                        Hello
-                    </th>
-                </tr>
-                
-                <tr>
-                    <td>
-                        <a href="https://www.youtube.com/">LINK</a>
-                    </td>
-                    <td>
-                        <a href="https://www.youtube.com/watch?v=QDia3e12czc">LINK</a>
-                    </td>
-                </tr>       
-            </table>
-
-			<br> <!-- break line -->
-			
-            <audio controls>
-  		        <source src="elements/Plankton.ogg" type="audio/ogg">
-		        Your browser does not support the audio element. Sike
-            </audio>            
+            <div>
+                zYumi107 
+                <a href="https://github.com/zYumi107" target="_blank">
+                    <button>GitHub</button>
+                </a>
+            </div>
+            <div>
+                Html course 
+                <a href="https://www.youtube.com/watch?v=G3e-cpL7ofc" target="_blank">
+                    <button>Youtube</button>
+                </a>
+            </div>
             
+            <br>
+
+	        <audio controls>
+  		        <source src="elements/plankton.ogg" type="audio/ogg">
+		        Your browser does not support the audio element. Sike
+            </audio>
         </main>
 
+
+
+
+
+
         <footer>
-			<hr>
+	    <hr>
             <p>Footer</p>
-			<hr>
+	    <hr>
         </footer>
 
     </body>
